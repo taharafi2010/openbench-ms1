@@ -1,0 +1,188 @@
+OPEN BENCH MS1: PARTS LIST
+
+General sizes in millimetres. Small differences between brands are normal.
+
+
+SCREWS AND FIXINGS
+
+M4 x 8 socket cap screw
+    Quantity: 36
+    Head 7 mm wide, 4 mm tall. 3 mm Allen key. Cuts its own thread in the
+    plastic.
+
+M4 x 12 socket cap screw
+    Quantity: 4
+    Phone deck. M4 x 10 also works.
+
+M4 x 20 socket cap screw
+    Quantity: 6
+    Join the stage to the phone head. Do not use 25 mm.
+
+M4 heat-set insert
+    Quantity: 6
+    8.1 mm long, for a 5.6 mm hole.
+
+M3 x 25 hex head screw
+    Quantity: 3
+    Lead screws. Head 5.5 mm across the flats.
+
+M3 nut
+    Quantity: 3
+    5.5 mm across the flats, 2.4 mm thick.
+
+O-ring, Viton
+    Quantity: 3
+    38 mm inside diameter, 2 mm thick.
+
+Disc magnet
+    Quantity: 6
+    6 mm diameter, 2 mm thick.
+
+Rubber foot, self-adhesive
+    Quantity: 10
+    10 mm diameter, 2 mm thick.
+
+
+OPTICS
+
+Objective lens, plan 20x / 0.40, 160 / 0.17
+    Quantity: 1
+    RMS thread (20.32 mm diameter, 0.706 mm pitch). 40 mm from the shoulder
+    to the tip. Barrel 25.5 mm diameter, narrowing to 23.3 mm, with a 15 mm
+    tip. Made for a 160 mm tube and 0.17 mm coverslips.
+
+Eyepiece, WF10x / 20
+    Quantity: 1
+    Barrel 23.2 mm diameter, 20 mm long. Head 34.1 mm diameter, 29.5 mm
+    tall.
+
+First-surface mirror, small
+    Quantity: 1
+    20 x 20 x 1.1 mm.
+
+First-surface mirror, large
+    Quantity: 1
+    39 x 32 x 1.1 mm.
+
+
+ELECTRONICS
+
+28BYJ-48 stepper motor, 5 V
+    Quantity: 3
+    Body 28 mm diameter, 19 mm deep. Shaft 5 mm. Mounting holes 35 mm apart.
+
+ULN2003 driver board
+    Quantity: 3
+    About 35 x 32 mm. Mounting holes 30 x 27 mm apart.
+
+ESP32 DevKit V1, USB-C
+    Quantity: 1
+    30 pins. About 51.5 x 28.3 mm. Pin rows 25.4 mm apart.
+
+LED grid, 3 x 3, WS2812
+    Quantity: 1
+    About 30 x 30 mm. LEDs 10 mm apart.
+
+Push switch
+    Quantity: 8
+    6 x 6 mm, 5 mm tall including the button.
+
+Rotary encoder
+    Quantity: 1
+    Body about 12.4 mm square. Threaded bushing 9 mm diameter, 7 mm long.
+    Knurled shaft 6 mm diameter, 20 mm long.
+
+
+OTHER
+
+iPhone 18 Pro, no case
+    Quantity: 1
+    150.0 x 71.9 x 8.8 mm.
+
+Microscope slide
+    Quantity: 1
+    76 x 26 mm or 75 x 25 mm, 0.9 to 1.2 mm thick. Coverslip up to 50 x 24
+    mm.
+
+PLA, white and matte black
+    Quantity: about 1 kg
+    Both colours together.
+
+Superglue
+    For the magnets.
+
+
+TOOLS
+
+3 mm Allen key
+    Quantity: 1
+
+3 mm ball-end Allen key
+    Quantity: 1
+
+Soldering iron
+    Quantity: 1
+    For the heat-set inserts.
+
+
+PRINTED PARTS
+
+Sizes are length x width x height, as printed. Loose sets show only what is in them.
+
+W1 stage chassis
+    Stage chassis, quantity 1: 142 x 143 x 98.4 mm
+
+W2 deck lid and crown
+    Deck lid, quantity 1: 142 x 131 x 2.3 mm
+    Crown, quantity 1: 142 x 67 x 29.1 mm
+
+W3 head shell
+    Head shell, quantity 1: 218 x 129.2 x 103 mm
+
+W4 head floor
+    Head floor, quantity 1: 208 x 124.2 x 97.9 mm
+
+W5 phone deck keys diffuser
+    Phone deck, quantity 1: 218 x 103.4 x 16.2 mm
+    Keys, quantity 8: 4 arrow keys, 4 step keys
+    Diffuser, quantity 1: 36.8 x 36.8 x 0.6 mm
+
+W6 riser plate
+    Riser plate, quantity 1: 136.2 x 125.2 x 29.5 mm
+
+B1 flexure body and tools
+    Flexure body, quantity 1: 133.5 x 116.8 x 49 mm
+    Band tool and nut tool, quantity 1 set: 4 pieces, only used during assembly
+
+B2 optics and drive
+    Stage band, quantity 1: 142 x 143 x 3.9 mm
+    Gears, quantity 6: 3 large, 3 small
+    Optics insert, quantity 1: 52.8 x 50.1 x 31.6 mm
+    Objective holder, quantity 1: 31 x 33.3 x 31.8 mm
+    Z foot, quantity 1: 28.2 x 16.6 x 29.4 mm
+    Holder spacer, quantity 1: 8 x 8 x 2 mm
+    Eyepiece tower, quantity 1: 48 x 78 x 66.5 mm
+    Eyepiece shims, quantity 6: 0.5, 1, 1, 2, 2 and 4 mm thick
+
+B3 controls and head band
+    Head band, quantity 1: 218 x 129.2 x 3.9 mm
+    Step key plate, quantity 1: 78 x 18 x 6.4 mm
+    Encoder bracket, quantity 1: 29 x 15.1 x 15 mm
+    Arrow key plate, quantity 1: 43 x 46 x 8.4 mm
+    Focus wheel, quantity 1: 40 x 40 x 9 mm
+
+B4 light tunnel and slide holder
+    Keel insert, quantity 1: 44 x 52.4 x 62.6 mm
+    Neck light tube, quantity 1: 20.8 x 20.8 x 16.8 mm
+    Slide block, quantity 1: 66 x 66 x 7 mm
+    Slide clips, quantity 4
+    Condenser washers, quantity 3: 2 large (10 mm), 1 thin (8 mm)
+
+B5 condenser
+    Condenser wheel, quantity 1: 94 x 94 x 5 mm
+    Condenser housing, quantity 1: 50.6 x 68 x 28.5 mm
+    Condenser hat, quantity 1: 46 x 52.5 x 11 mm
+    Condenser neck, quantity 1: 36.8 x 60.5 x 28 mm
+    Condenser retainer, quantity 1: 37.2 x 37.2 x 24.8 mm
+    Condenser neck cover, quantity 1: 15.8 x 49.8 x 7.8 mm
+    Condenser rib cover, quantity 1: 6.3 x 9.5 x 1.2 mm

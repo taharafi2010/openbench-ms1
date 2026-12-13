@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use the Open Bench MS1, please cite it as below."
+title: "Open Bench MS1"
+abstract: "A 3D-printed microscope that uses an iPhone 18 Pro as its camera and screen. 3D models, parts list and instruction manual."
+type: dataset
+authors:
+  - family-names: "Rafi"
+    given-names: "Taha"
+version: "1.0.0"
+license: CERN-OHL-S-2.0
+repository-code: "https://github.com/taharafi2010/openbench-ms1"
+url: "https://openbench.oesimracing.com/ms1/"
+keywords:
+  - microscope
+  - 3d-printing
+  - open-hardware
+  - iphone
+  - openflexure
