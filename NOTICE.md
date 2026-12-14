@@ -1,6 +1,6 @@
 # Notices
 
-**Open Bench MS1**, copyright 2026 Open Bench ([openbench.oesimracing.com](https://openbench.oesimracing.com/)). Licensed under the CERN Open Hardware Licence Version 2, Strongly Reciprocal (CERN-OHL-S-2.0). The full text is in `LICENSE.txt`.
+**Open Bench MS1**, copyright 2026 Open Bench ([openbenchlab.org](https://openbenchlab.org/)). Licensed under the CERN Open Hardware Licence Version 2, Strongly Reciprocal (CERN-OHL-S-2.0). The full text is in `LICENSE.txt`.
 
 This source describes open hardware. It is distributed without any express or implied warranty, including of merchantability, satisfactory quality and fitness for a particular purpose.
 

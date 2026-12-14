@@ -2,7 +2,7 @@
 
 A 3D-printed microscope that uses an iPhone 18 Pro as its camera and screen.
 
-**Website:** [openbench.oesimracing.com](https://openbench.oesimracing.com/) · [MS1 page](https://openbench.oesimracing.com/ms1/)
+**Website:** [openbenchlab.org](https://openbenchlab.org/) · [MS1 page](https://openbenchlab.org/ms1/)
 
 ![Open Bench MS1 microscope](images/hero.png)
 
