@@ -40,6 +40,10 @@ A 3D-printed microscope that uses an iPhone 18 Pro as its camera and screen.
 | [`3MF/3_Single_parts`](3MF/3_Single_parts) | Every part as its own file |
 | [`Source`](Source) | Editable CAD files |
 
+## Cite it
+
+Taha Rafi, *Open Bench MS1*, Zenodo. DOI: [10.5281/zenodo.25167192](https://doi.org/10.5281/zenodo.25167192)
+
 ## Licence
 
 [CERN-OHL-S-2.0](LICENSE.txt). You can build, change, share and sell it. If you pass on a changed version, or products made from it, share your source under the same licence and keep the [notices](NOTICE.md). Anything you sell or give away must also show `github.com/taharafi2010/openbench-ms1` on the product itself.

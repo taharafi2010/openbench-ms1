@@ -7,6 +7,7 @@ authors:
   - family-names: "Rafi"
     given-names: "Taha"
 version: "1.0.0"
+doi: 10.5281/zenodo.25167192
 license: CERN-OHL-S-2.0
 repository-code: "https://github.com/taharafi2010/openbench-ms1"
 url: "https://openbench.oesimracing.com/ms1/"
