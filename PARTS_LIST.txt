@@ -92,6 +92,18 @@ Rotary encoder
     Body about 12.4 mm square. Threaded bushing 9 mm diameter, 7 mm long.
     Knurled shaft 6 mm diameter, 20 mm long.
 
+Resistor, 10 kOhm, 1/4 W
+    Quantity: 2
+    Focus wheel.
+
+Resistor, 330 Ohm, 1/4 W
+    Quantity: 1
+    LED data wire.
+
+Motor extension lead, XH2.54, 5-pin, 30 cm
+    Quantity: 3
+    One per motor. Wired straight through, pin 1 to pin 1.
+
 
 OTHER
 
