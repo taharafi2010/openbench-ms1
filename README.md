@@ -35,6 +35,8 @@ A 3D-printed microscope that uses an iPhone 18 Pro as its camera and screen.
 |---|---|
 | [`INSTRUCTION_MANUAL.pdf`](INSTRUCTION_MANUAL.pdf) | How to print it and put it together |
 | [`PARTS_LIST.txt`](PARTS_LIST.txt) | Everything to buy and print, with sizes |
+| [`Electronics/MS1_wiring.pdf`](Electronics/MS1_wiring.pdf) | Wiring diagram, connection list and electronic parts |
+| [`Electronics`](Electronics) | The same schematic for KiCad 8 or later |
 | [`3MF/1_White`](3MF/1_White) | 6 plates in white PLA |
 | [`3MF/2_Black`](3MF/2_Black) | 5 plates in matte black PLA |
 | [`3MF/3_Single_parts`](3MF/3_Single_parts) | Every part as its own file |

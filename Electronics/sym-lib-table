@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "MS1")(type "KiCad")(uri "${KIPRJMOD}/MS1.kicad_sym")(options "")(descr "Open Bench MS1 modules"))
+)
